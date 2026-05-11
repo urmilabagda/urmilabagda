@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey Everyone! I'm Urmila 👋
 
-<!--
-**urmilabagda/urmilabagda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🎓 B.Tech Computer Engineering(AI &DS) Student
+- 💻 Learning Html,css,JS,Python and java
+- ☁️ Interested in Cloud,DevOps,Data Analysis and web devlopment
+- 📚 Exploring Web Development
+-  📚  UI/UX Design Enthusiast
+ 
 
-Here are some ideas to get you started:
+## 🛠 Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Languages
+
+<img src="https://skillicons.dev/icons?i=python,js,c,html,css,vscode,github,replit" />
